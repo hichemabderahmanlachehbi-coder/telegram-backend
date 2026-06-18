@@ -1,0 +1,25 @@
+{
+  "name": "telegram-orders-backend",
+  "version": "1.0.0",
+  "description": "Backend server to send orders from website to Telegram bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "telegram",
+    "orders",
+    "backend",
+    "nodejs",
+    "express"
+  ],
+  "author": "Hichem Center",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^3.3.2"
+  }
+}
